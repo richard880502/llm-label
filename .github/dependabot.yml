@@ -28,6 +28,13 @@ updates:
       time: "03:15"
       timezone: "Asia/Taipei"
     open-pull-requests-limit: 5
+    # Keep the SDK v1 runtime compatible until an explicit MCP v2 migration.
+    # See PR #127 for the previous deployment/import failure.
+    ignore:
+      - dependency-name: "mcp"
+        versions: [">=2.0.0"]
+      - dependency-name: "sse-starlette"
+        versions: [">=3.0.0"]
     groups:
       mcp-routine:
         applies-to: version-updates
