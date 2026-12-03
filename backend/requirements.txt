@@ -1,12 +1,12 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 python-multipart==0.0.34
 openpyxl==3.1.5
 xlrd==2.0.2
 python-jose[cryptography]==3.5.0
 bcrypt==5.0.0
 google-auth==2.63.1
-pyotp==2.12.1
+pyotp==2.12.2
 psycopg[binary]==3.3.9
 psycopg-pool==3.3.3
 httpx>=0.28.1,<1
