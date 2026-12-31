@@ -9,4 +9,4 @@ google-auth==2.63.1
 pyotp==2.12.1
 psycopg[binary]==3.3.9
 psycopg-pool==3.3.3
-httpx>=0.28.1,<1
+httpx>=0.29.0,<1
